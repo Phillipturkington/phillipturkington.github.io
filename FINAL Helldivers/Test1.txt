@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<head>
+<!--these are my meta tags with the help of w3 schools -->
+<meta charset="UTF-8"> </meta>
+<meta name= "Description"content ="Helldivers2loadouts">
+<meta name="keywords" content="helldivers,helldiver2loadouts,helldivers2,helldiverstwo">
+<meta name="author" content="Phillip Turkington">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<link rel= "stylesheet" href="Style.css"></link>
+<title>Helldivers 2 home page</title>
+</head>
+<body>
+<!-- I need hotspots-->
+
+<div class="background">
+  <div class="transbox">
+    <h1 align="center">helldivers 2</h1>
+	<h2 align="center">Phillip Turkington</h2>
+  </div>
+</div>
+
+<div class="navbar">
+  <a class="home" href="index.html"><i class="fa fa-fw fa-home"></i> Home</a>
+  <a class="opening" href="OPENING.html"><i class="fa fa-fw fa-"></i> Important information</a>
+  <a class="illuminate" href="ILLUMINATES.html"><i class="fa-solid fa-"></i>Illuminates</a>
+  <a class ="automaton" href="AUTOMATONS.html"><i class="fa-solid fa-"></i>Automatons</a>
+  <a class="terminade"href="TERMINIDS.html"><i class="fa-solid fa-"></i>Terminades</a>
+  <a class="warbonds" href="WARBONDS.html"><i class="fa fa-fw fa-"></i>Warbonds</a>
+  <a class="supweps" href="SUPPORTWEAPONS.html"><i class="fa-solid fa-"></i> Support weapons</a>
+  <a class="refrences" href="REFRENCES.html"><i class="fa-solid fa-"></i>refrences</a>
+
+
+
+<!-- this is the end of the picture and homepage first half-->
+
+
+
+<video width="90%" src="VIDEO/video.mp4" type="video/mp4">
+
+
+</body>
+
+
+</html>
